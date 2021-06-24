@@ -1,6 +1,6 @@
 
-#RoadMap
+# RoadMap
 
-*Pre-Release TBA
-*Release - end of June(06/21)
-*Add Edit - week 1 or 2 (06/21)
+* Pre-Release TBA
+* Release - end of June(06/21)
+* Add Edit - week 1 or 2 (06/21)
